@@ -337,7 +337,7 @@ describe("Bank accounts", () => {
     describe("Create RTP bank account", () => {
         it("should create an RTP bank account", async () => {
             const mockedRtpAccount: CreateRtpResponse = {
-                id: "ba_JW5ZtlKMlgS1",
+                id: "ba_000000000000",
                 type: "rtp",
                 name: "John Doe RTP",
                 beneficiary_name: "John Doe",
